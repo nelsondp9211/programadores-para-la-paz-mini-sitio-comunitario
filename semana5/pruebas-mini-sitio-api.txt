@@ -1,8 +1,8 @@
 Pruebas del mini-sitio y API – Clase 21
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Nelson Enrique Díaz Payares 
+Fecha: 23/05/2026
+Nombre de la rama: nelson_diaz_payares
 
 Prueba 1: Abrir mini-sitio
 
@@ -15,7 +15,7 @@ El navegador muestra el mini-sitio comunitario.
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta: Sí funcionó 
 
 Prueba 2: Cargar mensajes
 
@@ -28,7 +28,7 @@ Aparecen mensajes comunitarios con título, mensaje, categoría, audiencia, tono
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta: Sí, por supuesto 
 
 Prueba 3: Cargar calendario editorial
 
@@ -41,7 +41,7 @@ Aparecen 6 piezas del calendario editorial.
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta: Sí, por supuesto 
 
 Prueba 4: Ruta directa de mensajes
 
